@@ -6,6 +6,8 @@ This repository documents practical work focused on **Linux system administratio
 
 The practices are documented through detailed technical logs (*bitácoras*), including configuration steps, commands, explanations and screenshots.
 
+![Linux](https://img.shields.io/badge/Linux-system_administration-FCC624) ![SSH](https://img.shields.io/badge/SSH-remote_access-333333) ![RAID](https://img.shields.io/badge/RAID-storage-6D8086) ![Ansible](https://img.shields.io/badge/Ansible-automation-EE0000) ![Zabbix](https://img.shields.io/badge/Zabbix-monitoring-D40000) ![Phoronix](https://img.shields.io/badge/Phoronix-benchmarking-16803C)
+
 ## Topics
 
 Throughout these practices, I worked with technologies and concepts related to (among others):
